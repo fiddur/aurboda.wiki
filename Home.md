@@ -1,3 +1,7 @@
-Welcome to the aurboda wiki!
+# Aurboda Wiki
 
-Just added now to store some RECIPEs or usage tips.
+Welcome to the Aurboda wiki — usage tips and recipes for getting the most out of your health data.
+
+## Contents
+
+- [[Recipes]] — Scripts and integrations for sending data to Aurboda
